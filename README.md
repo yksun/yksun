@@ -1,6 +1,6 @@
 ### Hi, I'm Yukun Sun (孙宇坤)
 
-I assemble and compare fungal and lichen genomes at the Grainger Bioinformatics Center, [Field Museum](https://www.fieldmuseum.org/), Chicago. After hours I write iPhone apps and shoot film.
+I assemble and compare fungal and lichen genomes at the Grainger Bioinformatics Center, [Field Museum](https://www.fieldmuseum.org/), Chicago. I also write iPhone apps, and photography is my main hobby (mostly digital, some film).
 
 **Homepage:** [ysun.dev](https://ysun.dev) · [中文](https://ysun.dev/zh/)
 
